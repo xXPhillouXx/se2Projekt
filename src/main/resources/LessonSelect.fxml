@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="hdm.mi.se2.noniya.LessonSelectController"
+            prefWidth="800" prefHeight="600">
+
+    <top>
+        <StackPane style="-fx-padding: 15;">
+            <BorderPane>
+                <left>
+                    <Button text="Zurück" onAction="#handleBack"/>
+                </left>
+                <right>
+                    <Label fx:id="lblStars"
+                           text="★ 0 Sterne"
+                           style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #e6a817;"/>
+                </right>
+            </BorderPane>
+            <Label text="Lektion auswählen"
+                   style="-fx-font-size: 22px; -fx-font-weight: bold;"
+                   StackPane.alignment="CENTER"/>
+        </StackPane>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="8">
+            <BorderPane.margin>
+                <Insets bottom="40"/>
+            </BorderPane.margin>
+
+            <Button text="Section 1 – Present Simple"
+                    onAction="#handleSection1"
+                    prefWidth="320"
+                    style="-fx-font-size: 14px; -fx-padding: 12 20; -fx-cursor: hand;"/>
+
+            <Button text="Section 2 – Past Simple"
+                    onAction="#handleSection2"
+                    prefWidth="320"
+                    style="-fx-font-size: 14px; -fx-padding: 12 20; -fx-cursor: hand;"/>
+
+            <Button text="Section 3 – Present Perfect &amp; Future"
+                    onAction="#handleSection3"
+                    prefWidth="320"
+                    style="-fx-font-size: 14px; -fx-padding: 12 20; -fx-cursor: hand;"/>
+
+            <Button fx:id="btnSection4"
+                    text="Section 4 – Advanced Grammar"
+                    onAction="#handleSection4"
+                    prefWidth="320"
+                    style="-fx-font-size: 14px; -fx-padding: 12 20; -fx-cursor: hand;"/>
+            <Label fx:id="lblSection4Lock"
+                   text="Gesperrt – 5 Sterne benötigt"
+                   style="-fx-font-size: 12px; -fx-text-fill: #999999;"/>
+
+            <Button fx:id="btnSection5"
+                    text="Section 5 – Expert Level"
+                    onAction="#handleSection5"
+                    prefWidth="320"
+                    style="-fx-font-size: 14px; -fx-padding: 12 20; -fx-cursor: hand;"/>
+            <Label fx:id="lblSection5Lock"
+                   text="Gesperrt – 15 Sterne benötigt"
+                   style="-fx-font-size: 12px; -fx-text-fill: #999999;"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>

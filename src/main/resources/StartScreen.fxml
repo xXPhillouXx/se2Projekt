@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="hdm.mi.se2.noniya.StartScreen">
+
+    <Label text="Noniya"/>
+
+    <TextField fx:id="nameField" promptText="Create your name"/>
+
+    <ComboBox fx:id="userComboBox" promptText="Select existing user"/>
+
+    <Button fx:id="continueButton" text="Continue" onAction="#onContinueClick"/>
+
+    <Button fx:id="deleteUserButton" text="Delete" onAction="#onDeleteUser"/>
+    <Button fx:id="renameUserButton" text="Edit Name" onAction="#onRenameUser"/>
+
+</VBox>

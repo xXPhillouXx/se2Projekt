@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="hdm.mi.se2.noniya.Lessons" prefWidth="600" prefHeight="400">
+
+    <top>
+        <StackPane>
+            <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+            <BorderPane>
+                <left>
+                    <Button text="Back" onAction="#handleBack"/>
+                </left>
+            </BorderPane>
+            <ProgressBar fx:id="progressBar" prefWidth="250" style="-fx-accent: #888888;" />
+        </StackPane>
+    </top>
+
+    <center>
+        <VBox fx:id="questionContainer" alignment="CENTER" spacing="30" />
+    </center>
+
+    <bottom>
+        <Label fx:id="lblFeedback" style="-fx-font-size: 14px;" BorderPane.alignment="CENTER">
+            <BorderPane.margin>
+                <Insets bottom="40.0"/>
+            </BorderPane.margin>
+        </Label>
+    </bottom>
+
+</BorderPane>

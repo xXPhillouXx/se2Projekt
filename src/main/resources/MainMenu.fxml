@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="hdm.mi.se2.noniya.MainMenu" prefWidth="800" prefHeight="600">
+    <top>
+        <StackPane style="-fx-padding: 15;">
+            <BorderPane>
+                <left>
+                    <Button text="Logout" onAction="#handleLogout"/>
+                </left>
+                <right>
+                    <MenuButton text="Settings">
+                        <items>
+                            <CheckMenuItem fx:id="itemSound" onAction="#handleSoundToggle"/>
+                        </items>
+                    </MenuButton>
+                </right>
+            </BorderPane>
+            <Label fx:id="lblClock" StackPane.alignment="CENTER" />
+        </StackPane>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <BorderPane.margin>
+                <Insets bottom="60.0"/>
+            </BorderPane.margin>
+
+            <VBox alignment="CENTER" spacing="5">
+                <Label text="Noniya" style="-fx-font-family: 'Verdana'; -fx-font-weight: bold; -fx-font-size: 40px;"/>
+                <Label fx:id="lblSubtitle" />
+            </VBox>
+
+            <Button fx:id="btnLessons" text="Lessons" onAction="#handleLessons" style="-fx-padding: 10 20; -fx-font-size: 14; -fx-cursor: hand;" />
+            <Button text="Select Lesson" onAction="#handleLessonSelect" style="-fx-padding: 10 20; -fx-font-size: 14; -fx-cursor: hand;" />
+            <Button fx:id="btnErrors" onAction="#handleErrors" />
+            <Button fx:id="btnCards" text="Flashcards" onAction="#handleCard" style="-fx-padding: 10 20; -fx-font-size: 14; -fx-cursor: hand;" />
+        </VBox>
+    </center>
+</BorderPane>

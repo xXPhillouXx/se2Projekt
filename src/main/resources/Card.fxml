@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="hdm.mi.se2.noniya.CardController"
+            prefHeight="400.0" prefWidth="600.0">
+    <top>
+        <HBox spacing="10">
+            <Label text="Card:"/>
+            <Label fx:id="progressLabel" text="1/24"/>
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane>
+            <VBox alignment="CENTER" spacing="10">
+                <Label fx:id="cardFrontLabel" text="Front Side"/>
+                <Label fx:id="cardBackLabel" text="Back Side"/>
+            </VBox>
+        </StackPane>
+    </center>
+
+    <bottom>
+        <VBox spacing="10">
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Flip" onAction="#flipCard"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="I knew it" onAction="#knewCard"/>
+                <Button text="I didn't know" onAction="#didNotKnowCard"/>
+            </HBox>
+            <HBox spacing="10" alignment="CENTER">
+                <Button text="Previous" onAction="#previousCard"/>
+                <Button text="Next" onAction="#nextCard"/>
+            </HBox>
+        </VBox>
+    </bottom>
+</BorderPane>
